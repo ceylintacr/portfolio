@@ -77,7 +77,7 @@ window.SITE = {
             tech: ["Unity", "C#", "UI Toolkit"],
             cover: { icon: "grid", hue: 200 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/sudoku.webp",
-            github: "https://github.com/ceylintacr/Sudoku-Oyunu",
+            github: "https://github.com/ceylintacr/sudoku-game",
             demo: ""
         },
         {
@@ -94,7 +94,7 @@ window.SITE = {
             tech: ["Unity 2D", "C#", { tr: "Oyun Tasarımı", en: "Game Design" }],
             cover: { icon: "castle", hue: 22 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/tower-defense.webp",
-            github: "https://github.com/ceylintacr/Tower-Defense",
+            github: "https://github.com/ceylintacr/tower-defense",
             demo: ""
         },
         {
@@ -128,7 +128,7 @@ window.SITE = {
             tech: ["Python", "SQL", "JSON"],
             cover: { icon: "database", hue: 230 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/nosql-sql.webp",
-            github: "https://github.com/ceylintacr/NoSQL-to-SQL",
+            github: "https://github.com/ceylintacr/nosql-to-sql",
             demo: ""
         },
         {
@@ -145,7 +145,7 @@ window.SITE = {
             tech: ["C#", "WPF", { tr: "Graf Algoritmaları", en: "Graph Algorithms" }],
             cover: { icon: "graph", hue: 290 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/graf-analizi.webp",
-            github: "https://github.com/ceylintacr/Makale-Graf-Analizi",
+            github: "https://github.com/ceylintacr/article-graph-analysis",
             demo: ""
         },
         {
@@ -162,7 +162,7 @@ window.SITE = {
             tech: ["Java", "OOP", { tr: "Makine Öğrenmesi", en: "Machine Learning" }],
             cover: { icon: "chart", hue: 40 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/market-tahmin.webp",
-            github: "https://github.com/ceylintacr/Market-Tahmin-Analizi",
+            github: "https://github.com/ceylintacr/market-prediction",
             demo: ""
         },
         {
@@ -179,7 +179,7 @@ window.SITE = {
             tech: ["C", "C++", "RANSAC"],
             cover: { icon: "radar", hue: 180 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/lidar.webp",
-            github: "https://github.com/ceylintacr/Lidar-Geometrik-Analiz",
+            github: "https://github.com/ceylintacr/lidar-geometric-analysis",
             demo: ""
         },
         {
@@ -196,7 +196,7 @@ window.SITE = {
             tech: ["C", { tr: "Veri Yapıları", en: "Data Structures" }],
             cover: { icon: "terminal", hue: 330 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/console-notepad.webp",
-            github: "https://github.com/ceylintacr/Console-Notepad",
+            github: "https://github.com/ceylintacr/console-notepad",
             demo: ""
         }
     ],
