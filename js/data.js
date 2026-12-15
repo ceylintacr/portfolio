@@ -64,6 +64,40 @@ window.SITE = {
             demo: ""
         },
         {
+            title: { tr: "Kampüs Rezervasyon Sistemi", en: "Campus Reservation System" },
+            category: "masaustu",
+            short: {
+                tr: "Toplantı odası, laboratuvar ve cihazlar için takvim tabanlı rezervasyon uygulaması.",
+                en: "A calendar-based booking app for meeting rooms, labs and devices."
+            },
+            description: {
+                tr: "Kampüsteki ortak kaynaklar için bir rezervasyon motoru ve masaüstü uygulaması. Yoğun saat fiyatlandırması, hazırlık araları, haftalık kota ve iadeler, güvenilirlik puanı, paket rezervasyonlar ve bekleme listesi gibi kurallar komut satırı modülünde; PySide6 arayüzü ise yalnızca aynı komutları çağırıyor. Simüle edilen saat ileri alındıkça gelmeyenler, tamamlananlar ve bekleme listesinden atamalar belirli bir sırayla işleniyor. Senaryo, arayüz ve mutasyon testleriyle doğrulandı. Reyyan Karadeniz ile birlikte geliştirildi.",
+                en: "A reservation engine and desktop app for shared campus resources. Rules such as peak-hour pricing, preparation gaps, weekly quotas and refunds, a reliability score, package bookings and a waiting list live in a command-line module; the PySide6 interface only calls the same commands. As the simulated clock moves forward, no-shows, completions and waiting-list assignments are processed in a fixed order. Verified with scenario, UI and mutation tests. Built together with Reyyan Karadeniz."
+            },
+            tech: ["Python", "PySide6", "pytest"],
+            cover: { icon: "calendar", hue: 172 },   // kart kapağı: ikon + renk tonu (0-360)
+            image: "images/projects/campus-reservation.webp",
+            github: "https://github.com/ceylintacr/campus-reservation-system",
+            demo: ""
+        },
+        {
+            title: { tr: "Eşzamanlı Rezervasyon Sunucusu", en: "Concurrent Reservation Server" },
+            category: "web",
+            short: {
+                tr: "Kayıt haftası talepleri için zamanlama simülasyonu ve kilitli çok iş parçacıklı mod.",
+                en: "Scheduling simulation and a multi-threaded, lock-based mode for registration-week requests."
+            },
+            description: {
+                tr: "Kayıt haftasında gelen rezervasyon taleplerini işçilere dağıtan bir sunucu. FCFS, SJF, öncelik (yaşlanmalı) ve Round Robin politikalarını simüle edip bekleme sürelerini karşılaştırıyor. Canlı modda aynı talepler gerçek iş parçacıklarıyla çalışıyor; her kullanıcı ve slot için ayrı kilit kullanılıyor ve kilitler sabit sırayla alındığı için kilitlenme (deadlock) oluşmuyor. Gantt şeması ve zamanda gezinme sunan bir web arayüzü var. Reyyan Karadeniz ile birlikte geliştirildi.",
+                en: "A server that distributes registration-week reservation requests across workers. It simulates FCFS, SJF, priority (with aging) and Round Robin policies and compares their waiting times. In live mode the same requests run on real threads, with a separate lock for each user and slot; locks are always taken in a fixed order, so no deadlock can occur. A web interface shows a Gantt chart and lets you step through time. Built together with Reyyan Karadeniz."
+            },
+            tech: ["Python", "Threading", "JavaScript"],
+            cover: { icon: "server", hue: 210 },   // kart kapağı: ikon + renk tonu (0-360)
+            image: "images/projects/reservation-server.webp",
+            github: "https://github.com/ceylintacr/concurrent-reservation-server",
+            demo: ""
+        },
+        {
             title: "Sudoku",
             category: "oyun",
             short: {
