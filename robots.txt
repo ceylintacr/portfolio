@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ceylinacar.vercel.app/sitemap.xml
+Sitemap: https://ceylintacr.github.io/portfolio/sitemap.xml

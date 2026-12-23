@@ -1,6 +1,6 @@
 # Ceylin Tuğba Acar — Kişisel Portfolyo
 
-🔗 **https://ceylinacar.vercel.app**
+🔗 **https://ceylintacr.github.io/portfolio/**
 
 Saf HTML, CSS ve JavaScript ile yazılmış, framework gerektirmeyen kişisel portfolyo sitesi.
 
