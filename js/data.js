@@ -118,18 +118,18 @@ window.SITE = {
             title: "Sudoku",
             category: "oyun",
             short: {
-                tr: "Denemelerini ana tahtayı bozmadan yapabildiğin pastel temalı Sudoku.",
-                en: "A pastel Sudoku where you can test your guesses without touching the main board."
+                tr: "Aklındaki rakamı ayrı bir dalda deneyebildiğin, pudra renkli bir sudoku.",
+                en: "A sudoku in powdery colours where you can try a digit on a separate branch."
             },
             description: {
-                tr: "Klasik Sudoku deneyimini yenilikçi \"Dallanma (Branching)\" mekaniği ile birleştiren bir bulmaca oyunu. Oyuncu bir hücrede emin değilse yeni bir dal açar, tahminini orada dener; yanlışsa dalı atar, ana tahta hiç bozulmaz. Dokunmatik uyumlu, WebGL ve Android hedefli.",
-                en: "A puzzle game that combines classic Sudoku with an original \"Branching\" mechanic. When unsure about a cell, the player opens a new branch and tries the guess there; if it turns out wrong, the branch is discarded and the main board stays intact. Touch-friendly, targeting WebGL and Android."
+                tr: "Emin olmadığın bir rakamı ayrı bir dalda deneyip sonra tahtaya ekleyebildiğin ya da vazgeçebildiğin bir sudoku oyunu. Bulmacaların zorluğunu boş hücre sayısı değil, çözmek için gereken teknikler belirliyor: oyun her bulmacayı bir insan gibi çözüp seviyesini ölçüyor. Türkçe ve İngilizce, dokunmatik ekran ve klavyeyle oynanıyor.",
+                en: "A sudoku game where you can try a digit on a separate branch, then keep it or throw it away. The difficulty comes from the solving techniques a puzzle needs, not from how many cells are empty: the game solves each puzzle the way a person would and measures its level. In English and Turkish, playable by touch and keyboard."
             },
-            tech: ["Unity", "C#", "UI Toolkit"],
+            tech: ["Unity", "C#", "Unity UI"],
             cover: { icon: "grid", hue: 200 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/sudoku.webp",
             github: "https://github.com/ceylintacr/sudoku-game",
-            demo: ""
+            demo: "https://ceylintacr.github.io/sudoku-game/"
         },
         {
             title: "Çürüyen Saltanat",
