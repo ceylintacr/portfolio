@@ -186,12 +186,12 @@ window.SITE = {
             title: { tr: "Makale Graf Analizi", en: "Article Graph Analysis" },
             category: "masaustu",
             short: {
-                tr: "Makale atıf grafı üzerinde h-index, betweenness ve k-core analizi.",
-                en: "h-index, betweenness and k-core analysis on an article citation graph."
+                tr: "Makaleler arasındaki atıfları zaman çizgisinde gösteren bir harita.",
+                en: "A map that shows citations between articles on a timeline."
             },
             description: {
-                tr: "JSON tabanlı bir makale atıf grafını yükleyip görselleştiren; h-index, betweenness merkeziliği ve k-core ayrıştırması gibi graf algoritmalarını uygulayan C# / WPF masaüstü uygulaması.",
-                en: "A C# / WPF desktop application that loads and visualizes a JSON-based article citation graph and applies graph algorithms such as h-index, betweenness centrality and k-core decomposition."
+                tr: "1.000 bilgisayarlı görü makalesini yıllarına göre dizip birbirlerine yaptıkları atıfları çizen bir masaüstü uygulaması. Bir makaleden başlayıp haritayı adım adım büyütebiliyor, ağı birbirine bağlayan makaleleri ve sıkı grupları görebiliyorsun. h-indeksi, aradalık ve k-çekirdek algoritmaları C# ile sıfırdan yazıldı.",
+                en: "A desktop app that arranges 1,000 computer vision articles by year and draws the citations between them. You can start from one article and grow the map step by step, and see which articles link the network and which form tight groups. The h-index, betweenness and k-core algorithms are written from scratch in C#."
             },
             tech: ["C#", "WPF", { tr: "Graf Algoritmaları", en: "Graph Algorithms" }],
             cover: { icon: "graph", hue: 290 },   // kart kapağı: ikon + renk tonu (0-360)
