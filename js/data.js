@@ -203,14 +203,14 @@ window.SITE = {
             title: { tr: "Market Tahmin Analizi", en: "Market Prediction Analysis" },
             category: "veri",
             short: {
-                tr: "KNN ve Karar Ağacı ile müşteri verisinden ürün kategorisi tahmini.",
-                en: "Product category prediction from customer data with KNN and Decision Trees."
+                tr: "Bir market satışının kategorisini iki yöntemle tahmin edip karşılaştırıyor.",
+                en: "Guesses the category of a market sale with two methods and compares them."
             },
             description: {
-                tr: "KNN ve Karar Ağacı algoritmaları hiçbir kütüphane kullanılmadan sıfırdan yazıldı. Müşteri verilerinden ürün kategorisi tahmini yapan, nesne yönelimli mimariyle tasarlanmış bir Java makine öğrenmesi uygulaması.",
-                en: "KNN and Decision Tree algorithms written from scratch without any libraries. A Java machine learning application with an object-oriented design that predicts product categories from customer data."
+                tr: "Marka, tutar ve müşterinin cinsiyetinden satışın kategorisini tahmin eden bir masaüstü uygulaması. En yakın komşu ve karar ağacı Java ile sıfırdan yazıldı. Hangi kategorilerin karıştığı görülüyor, bir fiş doldurup iki yöntemin tahmini denenebiliyor.",
+                en: "A desktop app that guesses the category of a sale from its brand, amount and the customer's gender. Nearest neighbours and a decision tree are written from scratch in Java. It shows which categories get confused, and you can fill in a receipt to see what both methods guess."
             },
-            tech: ["Java", "OOP", { tr: "Makine Öğrenmesi", en: "Machine Learning" }],
+            tech: ["Java", "Swing", { tr: "Makine Öğrenmesi", en: "Machine Learning" }],
             cover: { icon: "chart", hue: 40 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/market-tahmin.webp",
             github: "https://github.com/ceylintacr/market-prediction",
