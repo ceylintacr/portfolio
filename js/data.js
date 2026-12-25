@@ -163,7 +163,7 @@ window.SITE = {
             cover: { icon: "database", hue: 230 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/nosql-sql.webp",
             github: "https://github.com/ceylintacr/nosql-to-sql",
-            demo: ""
+            demo: "https://ceylintacr.github.io/nosql-to-sql/"
         },
         {
             title: { tr: "Makale Graf Analizi", en: "Article Graph Analysis" },
@@ -210,11 +210,11 @@ window.SITE = {
                 tr: "2D LIDAR sensör verilerini işleyip RANSAC algoritmasıyla noktalardan doğru parçaları tespit eden, doğrular arasındaki açı ve kesişimleri hesaplayan geometrik analiz projesi.",
                 en: "A geometric analysis project that processes 2D LIDAR sensor data, detects line segments from points with the RANSAC algorithm and calculates the angles and intersections between them."
             },
-            tech: ["C", "C++", "RANSAC"],
+            tech: ["C++", "RANSAC", "WebAssembly"],
             cover: { icon: "radar", hue: 180 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/lidar.webp",
             github: "https://github.com/ceylintacr/lidar-geometric-analysis",
-            demo: ""
+            demo: "https://ceylintacr.github.io/lidar-geometric-analysis/"
         },
         {
             title: "Console Notepad",
