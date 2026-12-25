@@ -98,6 +98,23 @@ window.SITE = {
             demo: ""
         },
         {
+            title: "Harfiye",
+            category: "oyun",
+            short: {
+                tr: "Gazete bulmacası görünümünde, her gün yeni kelimeli Türkçe kelime oyunu.",
+                en: "A Turkish word game that looks like a newspaper puzzle, with a new word every day."
+            },
+            description: {
+                tr: "Beş harfli gizli kelimeyi altı denemede bulmaya çalıştığın bir oyun. Günlük bulmacada herkese aynı kelime geliyor ve bunun için sunucu gerekmiyor. Oynadıkça kazanılan mürekkeple tema ve kitap kurduna kostüm alınıyor.",
+                en: "A game where you find a hidden five-letter word in six guesses. Everyone gets the same daily word, with no server needed for it. Playing earns ink for themes and bookworm outfits."
+            },
+            tech: ["JavaScript", "HTML", "CSS"],
+            cover: { icon: "grid", hue: 45 },   // kart kapağı: ikon + renk tonu (0-360)
+            image: "images/projects/harfiye.webp",
+            github: "https://github.com/ceylintacr/harfiye",
+            demo: "https://ceylintacr.github.io/harfiye/"
+        },
+        {
             title: "Sudoku",
             category: "oyun",
             short: {
