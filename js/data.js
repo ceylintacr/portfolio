@@ -237,14 +237,14 @@ window.SITE = {
             title: "Console Notepad",
             category: "masaustu",
             short: {
-                tr: "C ile yazılmış, modüler mimarili konsol metin editörü.",
-                en: "A console text editor with a modular architecture, written in C."
+                tr: "Windows konsolunda çalışan, C ile yazılmış bir metin editörü.",
+                en: "A text editor that runs in the Windows console, written in C."
             },
             description: {
-                tr: "Dosya açma/kaydetme, dahili dosya gezgini ve geri al (undo) desteği sunan, modüler mimariye sahip konsol tabanlı bir metin editörü. Bellek yönetimi ve veri yapıları üzerine pratik.",
-                en: "A console-based text editor with a modular architecture, offering file open/save, a built-in file browser and undo support. Practice in memory management and data structures."
+                tr: "Kendi dosya gezgini, yazdıkça arama, seçim ve pano desteği olan bir editör. Geri alma kelime kelime çalışıyor, imleç Türkçe harflerde doğru ilerliyor. Windows API dışında kütüphane kullanmıyor.",
+                en: "An editor with its own file browser, search as you type, selection and clipboard support. Undo works word by word, and the cursor handles Turkish letters correctly. It uses no library other than the Windows API."
             },
-            tech: ["C", { tr: "Veri Yapıları", en: "Data Structures" }],
+            tech: ["C", "Windows API"],
             cover: { icon: "terminal", hue: 330 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/console-notepad.webp",
             github: "https://github.com/ceylintacr/console-notepad",
