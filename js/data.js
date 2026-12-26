@@ -50,12 +50,12 @@ window.SITE = {
             title: "VulnLab",
             category: "web",
             short: {
-                tr: "SQL Injection, XSS ve IDOR gibi açıkları önce istismar edip sonra kapattığım eğitim laboratuvarı.",
-                en: "A training lab where I exploit flaws like SQL Injection, XSS and IDOR, then fix them."
+                tr: "Dört web açığını deneyip düzeltilmiş hâliyle karşılaştırabildiğin bir laboratuvar.",
+                en: "A lab where you try four web vulnerabilities and compare them with the fixed code."
             },
             description: {
-                tr: "Kasıtlı olarak güvenlik açıkları barındıran, eğitim amaçlı bir Flask uygulaması. Her seviyede bir zafiyet önce istismar ediliyor, ardından güvenli sürümü yazılıyor: SQL Injection'a karşı parametreli sorgular, XSS'e karşı otomatik HTML kaçışı, IDOR'a karşı sahiplik kontrolü ve zayıf şifre saklamaya karşı hash'leme. Güvenlik nedeniyle yalnızca yerel bilgisayarda çalışacak şekilde tasarlandı.",
-                en: "A deliberately vulnerable Flask application built for learning. At each level a vulnerability is first exploited, then its secure version is written: parameterized queries against SQL Injection, automatic HTML escaping against XSS, ownership checks against IDOR and password hashing against weak password storage. For safety, it is designed to run only on the local machine."
+                tr: "Uydurma bir evcil hayvan otelinin sitesine saldırıp yazdığının sunucuda ne yaptığını görebildiğin bir Flask uygulaması. SQL injection, XSS, IDOR ve düz yazıyla saklanan şifreler için birer seviye var. Her seviyede düzeltilmiş sürüme geçip aynı saldırının neden işlemediğine bakabiliyorsun. Açıklar bilerek bırakıldığı için yalnızca kendi bilgisayarında çalışıyor.",
+                en: "A Flask app where you attack the website of a made-up pet hotel and see what your input did on the server. There is a level each for SQL injection, XSS, IDOR and plain text passwords. On every level you can switch to the fixed version and see why the same attack fails. Because it is vulnerable on purpose, it runs only on your own computer."
             },
             tech: ["Python", "Flask", "SQLite", "OWASP"],
             cover: { icon: "shield", hue: 268 },   // kart kapağı: ikon + renk tonu (0-360)
