@@ -44,7 +44,7 @@ window.SITE = {
         "Penetration Testing"
     ],
 
-    // category: "oyun" | "masaustu" | "veri" | "web"
+    // category: "oyun" | "masaustu" | "veri" | "web" | "mobil"
     projects: [
         {
             title: "VulnLab",
@@ -61,6 +61,23 @@ window.SITE = {
             cover: { icon: "shield", hue: 268 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/vulnlab.webp",
             github: "https://github.com/ceylintacr/vulnlab-simulator",
+            demo: ""
+        },
+        {
+            title: { tr: "Çevrimdışı Ekipman Takibi", en: "Offline Equipment Tracker" },
+            category: "mobil",
+            short: {
+                tr: "Laboratuvar ekipmanlarını internet yokken de ödünç verebildiğin bir tablet uygulaması.",
+                en: "A tablet app for lending lab equipment, even without a connection."
+            },
+            description: {
+                tr: "Ekipmanları QR koduyla ödünç verip geri aldığın bir Flutter uygulaması. İşlemler önce cihaza kaydediliyor, bağlantı gelince gönderiliyor. İki tablet çevrimdışıyken aynı ekipmanı verirse hepsi aynı sırada anlaşıyor, geç kalan işlem geri alınıyor ve zaman çizgisi nedenini gösteriyor. Kurallar arayüzden ayrı bir Dart modülünde.",
+                en: "A Flutter app for lending and returning equipment with QR codes. Actions are saved on the device first and sent when there is a connection. If two tablets lend the same item while offline, they all agree on one order, the later action is rolled back and a timeline shows why. The rules live in a Dart module that is separate from the interface."
+            },
+            tech: ["Flutter", "Dart", "SQLite"],
+            cover: { icon: "server", hue: 350 },   // kart kapağı: ikon + renk tonu (0-360)
+            image: "images/projects/equipment-tracker.webp",
+            github: "https://github.com/ceylintacr/offline-equipment-tracker",
             demo: ""
         },
         {
@@ -84,12 +101,12 @@ window.SITE = {
             title: { tr: "Eşzamanlı Rezervasyon Sunucusu", en: "Concurrent Reservation Server" },
             category: "web",
             short: {
-                tr: "Kayıt haftası talepleri için zamanlama simülasyonu ve kilitli çok iş parçacıklı mod.",
-                en: "Scheduling simulation and a multi-threaded, lock-based mode for registration-week requests."
+                tr: "Çok sayıda kişi aynı anda aynı yeri isteyince ne olduğunu gösteren bir simülasyon.",
+                en: "A simulation of what happens when many people want the same slot at once."
             },
             description: {
-                tr: "Kayıt haftasında gelen rezervasyon taleplerini işçilere dağıtan bir sunucu. FCFS, SJF, öncelik (yaşlanmalı) ve Round Robin politikalarını simüle edip bekleme sürelerini karşılaştırıyor. Canlı modda aynı talepler gerçek iş parçacıklarıyla çalışıyor; her kullanıcı ve slot için ayrı kilit kullanılıyor ve kilitler sabit sırayla alındığı için kilitlenme (deadlock) oluşmuyor. Gantt şeması ve zamanda gezinme sunan bir web arayüzü var.",
-                en: "A server that distributes registration-week reservation requests across workers. It simulates FCFS, SJF, priority (with aging) and Round Robin policies and compares their waiting times. In live mode the same requests run on real threads, with a separate lock for each user and slot; locks are always taken in a fixed order, so no deadlock can occur. A web interface shows a Gantt chart and lets you step through time."
+                tr: "Aynı birkaç yeri ayırtmak isteyen talepleri işçilere dağıtan bir sunucu. Dört zamanlama politikasını (ilk gelen, en kısa iş, öncelik, sırayla) adım adım oynatabiliyor ve aynı taleplerde kimin sonucunun değiştiğini karşılaştırabiliyorsun. Talepler gerçek iş parçacıklarıyla da çalışıyor: her kullanıcının ve her yerin ayrı kilidi var, kilitler hep aynı sırayla alındığı için kilitlenme olmuyor. Arayüz Türkçe ve İngilizce.",
+                en: "A server that hands out requests for the same few slots to its workers. You can play four scheduling policies step by step (first come, shortest job, priority, round robin) and compare whose result changes. The same requests also run on real threads: every user and slot has its own lock, and locks are always taken in the same order, so no deadlock can occur. The interface works in English and Turkish."
             },
             tech: ["Python", "Threading", "JavaScript"],
             cover: { icon: "server", hue: 210 },   // kart kapağı: ikon + renk tonu (0-360)
@@ -139,10 +156,10 @@ window.SITE = {
                 en: "A tower defense game where ancient towers hold the walls against cursed undead."
             },
             description: {
-                tr: "Lanetli ölülere karşı son surları kadim kulelerle savunduğun bir kule savunma (tower defense) oyunu. Dalga sistemi, kule yerleştirme ve yükseltme mekanikleri, düşman yol bulma ve oyun ekonomisi Unity ile geliştirildi.",
-                en: "A tower defense game in which you defend the last walls against cursed undead with ancient towers. The wave system, tower placement and upgrades, enemy pathfinding and the in-game economy were built in Unity."
+                tr: "Lanetli ölülere karşı son surları kadim kulelerle savunduğun bir kule savunma (tower defense) oyunu. Dalga sistemi, kule yerleştirme ve yükseltme mekanikleri, düşman yolu ve oyun ekonomisi C# ve WPF ile yazıldı.",
+                en: "A tower defense game in which you defend the last walls against cursed undead with ancient towers. The wave system, tower placement and upgrades, enemy path and the in-game economy were written in C# with WPF."
             },
-            tech: ["Unity 2D", "C#", { tr: "Oyun Tasarımı", en: "Game Design" }],
+            tech: ["C#", "WPF", { tr: "Oyun Tasarımı", en: "Game Design" }],
             cover: { icon: "castle", hue: 22 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/tower-defense.webp",
             github: "https://github.com/ceylintacr/tower-defense",

@@ -11,7 +11,7 @@ const EASE_OUT = "cubic-bezier(0.23, 1, 0.32, 1)";
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
-const CATEGORY_ORDER = ["oyun", "web", "veri", "masaustu"];
+const CATEGORY_ORDER = ["oyun", "web", "veri", "masaustu", "mobil"];
 
 // Kapak ikonları: ince çizgili, 24x24
 const COVER_ICONS = {
