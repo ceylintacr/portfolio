@@ -149,21 +149,21 @@ window.SITE = {
             demo: "https://ceylintacr.github.io/sudoku-game/"
         },
         {
-            title: "Çürüyen Saltanat",
+            title: { tr: "Çürüyen Saltanat", en: "The Rotting Reign" },
             category: "oyun",
             short: {
-                tr: "Lanetli ölülere karşı kadim kulelerle savunma yaptığın kule savunma oyunu.",
-                en: "A tower defense game where ancient towers hold the walls against cursed undead."
+                tr: "Dönen çarklarla dolu bir haritada, kulelerin yerin içinden yükseldiği bir kule savunma oyunu.",
+                en: "A tower defense game on a clockwork map where towers rise out of the ground."
             },
             description: {
-                tr: "Lanetli ölülere karşı son surları kadim kulelerle savunduğun bir kule savunma (tower defense) oyunu. Dalga sistemi, kule yerleştirme ve yükseltme mekanikleri, düşman yolu ve oyun ekonomisi C# ve WPF ile yazıldı.",
-                en: "A tower defense game in which you defend the last walls against cursed undead with ancient towers. The wave system, tower placement and upgrades, enemy path and the in-game economy were written in C# with WPF."
+                tr: "Lanetlileri on akın boyunca kapıdan uzak tuttuğun, tarayıcıda oynanan bir kule savunma oyunu. Üç harita, yükseltilebilen üç kule ve iki büyü var. Dağlar, denizler ve gölgeler açılışta kodla çiziliyor, hiçbir oyun motoru ya da kütüphane kullanılmıyor. Türkçe ve İngilizce.",
+                en: "A tower defense game for the browser where you keep the cursed away from the gate for ten waves. It has three maps, three towers to upgrade and two spells. The mountains, seas and shadows are drawn in code when a map opens, with no game engine or library. In English and Turkish."
             },
-            tech: ["C#", "WPF", { tr: "Oyun Tasarımı", en: "Game Design" }],
+            tech: ["JavaScript", "Canvas", "HTML", "CSS"],
             cover: { icon: "castle", hue: 22 },   // kart kapağı: ikon + renk tonu (0-360)
             image: "images/projects/tower-defense.webp",
             github: "https://github.com/ceylintacr/tower-defense",
-            demo: ""
+            demo: "https://ceylintacr.github.io/tower-defense/"
         },
         {
             title: { tr: "Şifre Gücü Analizcisi", en: "Password Strength Analyzer" },
